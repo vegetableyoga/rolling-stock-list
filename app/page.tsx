@@ -119,7 +119,6 @@ export default function RollingStockApp() {
     <div className="min-h-screen bg-[#fdfcf0] text-stone-800 p-4 font-sans pb-32">
       <header className="max-w-md mx-auto mb-4">
         <div className="flex justify-between items-end border-b-2 border-stone-300 pb-2">
-          {/* 修正箇所1: ヘッダータイトル */}
           <h1 className="text-xl font-bold tracking-tight text-stone-700">Rolling Stock List</h1>
           <div className="flex gap-4">
             <button onClick={() => setIsSorting(!isSorting)} className={`${isSorting ? 'text-amber-600' : 'text-stone-400'}`}>
@@ -229,14 +228,13 @@ export default function RollingStockApp() {
         </div>
       </main>
 
-      {/* 修正箇所2: フッターボタン */}
+      {/* フッターボタン（表記変更済み） */}
       <div className="fixed bottom-8 left-1/2 -translate-x-1/2 w-full max-w-md px-4">
         <button onClick={copyShoppingList} className="w-full flex items-center justify-center gap-3 bg-stone-800 text-white py-4 rounded-xl shadow-2xl hover:bg-stone-700 active:scale-95 transition-all">
           <ShoppingCart size={20} />
-          <span className="font-bold tracking-widest text-sm uppercase">要補充の一覧をコピー</span>
+          <span className="font-bold tracking-widest text-sm uppercase">要補充リストをコピー</span>
         </button>
       </div>
     </div>
   );
 }
-
